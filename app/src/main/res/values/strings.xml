@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">震动工坊</string>
+    <string name="nav_pulse">脉冲</string>
+    <string name="nav_loop">循环</string>
+    <string name="nav_pad">触控板</string>
+    <string name="nav_function">函数</string>
+    <string name="cd_haptic_button">震动触发按键</string>
+    <string name="cd_delete_preset">删除预设</string>
+    <string name="cd_play_preset">运行预设</string>
+    <string name="cd_stop_vibration">停止震动</string>
+    <string name="cd_add_node">添加节点</string>
+    <string name="cd_edit_preset">编辑预设</string>
+    <string name="cd_save_preset">保存预设</string>
+</resources>

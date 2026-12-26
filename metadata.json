@@ -1,0 +1,6 @@
+{
+  "name": "震动工坊",
+  "description": "自由控制手机震动强度、多节点循环波形、第一象限XY触控板与安全数学震动函数实验室。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
